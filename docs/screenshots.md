@@ -1,6 +1,6 @@
 # Screenshot captions
 
-The version 2.2.0 captures were produced from the local WordPress 7.1.5 QA site with fictional content. They contain no client data or credentials:
+The captures were produced from a local WordPress QA site with fictional Prishtina content. They contain no client data or credentials:
 
 1. **Overview** — SchemaDeck status, enabled output, and validation summary.
 2. **Business identity** — Organization or local-business details used by the global graph.

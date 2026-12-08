@@ -2,9 +2,9 @@
 Contributors: bealphadigital
 Tags: schema, structured data, json-ld, schema.org, seo
 Requires at least: 6.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.2.1
+Stable tag: 2.2.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -133,6 +133,10 @@ SchemaDeck is licensed under GPL-2.0-or-later. See `LICENSE`.
 
 == Upgrade Notice ==
 
+= 2.2.2 =
+
+Documentation screenshots and demo data now use Prishtina. No settings or output changes.
+
 = 2.2.1 =
 
 Recommended for every site. Review Integrations after upgrading so Product and Event schema stay with the plugin you want to own them. Existing settings and content are kept.
@@ -142,6 +146,10 @@ Recommended for every site. Review Integrations after upgrading so Product and E
 Back up the database before upgrading a production site. After upgrading, review compatibility modes and validate representative URLs. SchemaDeck runs versioned migrations during activation or initialization without deleting content metadata.
 
 == Changelog ==
+
+= 2.2.2 =
+
+* Updated documentation screenshots and demo data.
 
 = 2.2.1 =
 

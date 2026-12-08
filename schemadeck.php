@@ -3,7 +3,7 @@
  * Plugin Name: SchemaDeck Structured Data
  * Plugin URI:  https://bealpha-digital.com/schemadeck/
  * Description: Structured Data Management for WordPress.
- * Version:     2.2.1
+ * Version:     2.2.2
  * Author:      Be Alpha
  * Author URI:  https://bealpha-digital.com/
  * Text Domain: schemadeck-structured-data
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SCHEMADECK_VERSION', '2.2.1' );
+define( 'SCHEMADECK_VERSION', '2.2.2' );
 define( 'SCHEMADECK_FILE', __FILE__ );
 define( 'SCHEMADECK_PATH', plugin_dir_path( __FILE__ ) );
 define( 'SCHEMADECK_URL', plugin_dir_url( __FILE__ ) );
