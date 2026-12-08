@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1544" height="500" viewBox="0 0 1544 500" role="img" aria-labelledby="title desc">
+  <title id="title">SchemaDeck by Be Alpha</title>
+  <desc id="desc">Structured Data Management for WordPress</desc>
+  <defs>
+    <linearGradient id="bg" x1="120" y1="20" x2="1410" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18123D"/>
+      <stop offset=".58" stop-color="#3828B8"/>
+      <stop offset="1" stop-color="#6D5DFC"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#A59BFF" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#A59BFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1544" height="500" fill="url(#bg)"/>
+  <circle cx="1300" cy="90" r="290" fill="url(#glow)"/>
+  <g fill="none" stroke="#B9B2FF" stroke-width="3" opacity=".55">
+    <path d="M1050 120h170l80 80h164M1000 250h210l65 65h190M1060 390h140l70-70"/>
+    <circle cx="1050" cy="120" r="11" fill="#B9B2FF"/>
+    <circle cx="1000" cy="250" r="11" fill="#B9B2FF"/>
+    <circle cx="1060" cy="390" r="11" fill="#B9B2FF"/>
+    <circle cx="1464" cy="200" r="11" fill="#B9B2FF"/>
+    <circle cx="1465" cy="315" r="11" fill="#B9B2FF"/>
+  </g>
+  <text x="118" y="214" fill="#fff" font-family="system-ui, -apple-system, sans-serif" font-size="82" font-weight="750">SchemaDeck</text>
+  <text x="122" y="280" fill="#DCD8FF" font-family="system-ui, -apple-system, sans-serif" font-size="30">Structured Data Management for WordPress</text>
+  <text x="122" y="352" fill="#fff" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="650" letter-spacing="3">BY BE ALPHA</text>
+</svg>

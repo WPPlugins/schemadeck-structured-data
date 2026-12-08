@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">SchemaDeck</title>
+  <defs>
+    <linearGradient id="g" x1="20" y1="18" x2="234" y2="238" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6D5DFC"/>
+      <stop offset="1" stop-color="#3223A7"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="52" fill="url(#g)"/>
+  <path d="M66 74a22 22 0 0 1 22-22h80a22 22 0 0 1 22 22v18h-22V76a4 4 0 0 0-4-4H92a4 4 0 0 0-4 4v26c0 3 2 5 5 6l70 18c16 4 27 19 27 35v21a22 22 0 0 1-22 22H88a22 22 0 0 1-22-22v-18h22v16a4 4 0 0 0 4 4h72a4 4 0 0 0 4-4v-17c0-7-5-13-12-15l-70-18a27 27 0 0 1-20-26V74Z" fill="#fff"/>
+  <circle cx="66" cy="74" r="13" fill="#B9B2FF"/>
+  <circle cx="190" cy="182" r="13" fill="#B9B2FF"/>
+</svg>

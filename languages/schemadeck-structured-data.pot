@@ -1,0 +1,1099 @@
+# Copyright (C) 2026 Be Alpha
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-05T09:02:39+00:00\n"
+"Project-Id-Version: SchemaDeck Structured Data 2.2.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/schemadeck-structured-data\n"
+"X-Domain: schemadeck-structured-data\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: schemadeck.php:3
+msgid "SchemaDeck Structured Data"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: schemadeck.php:4
+msgid "https://bealpha-digital.com/schemadeck/"
+msgstr ""
+
+#. Description of the plugin
+#: schemadeck.php:5
+msgid "Structured Data Management for WordPress."
+msgstr ""
+
+#. Author of the plugin
+#: schemadeck.php:7
+msgid "Be Alpha"
+msgstr ""
+
+#. Author URI of the plugin
+#: schemadeck.php:8
+msgid "https://bealpha-digital.com/"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:30
+msgid "Overview"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:31
+msgid "Business Information"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:32
+msgid "Schema Configuration"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:33
+msgid "Field Mapping"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:34
+msgid "Integrations"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:35
+msgid "Validation"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:36
+msgid "Tools"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:47
+#: includes/admin/class-admin-page.php:48
+#: includes/admin/class-admin-page.php:100
+#: includes/admin/class-admin-page.php:125
+#: includes/admin/class-meta-boxes.php:56
+msgid "SchemaDeck"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:88
+msgid "Getting started"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:89
+msgid "Start with Business Information, choose schema types for public content, then review Validation. SchemaDeck emits JSON-LD only when global output and the post type are enabled."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:95
+msgid "Per-post overrides"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:96
+msgid "Mapped post types receive a SchemaDeck panel in the editor. Its values override global mapping for that post only. Custom JSON must have an object or array root."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:100
+msgid "Schema.org reference"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:111
+msgid "You do not have permission to manage SchemaDeck."
+msgstr ""
+
+#. translators: %s: SchemaDeck version number.
+#: includes/admin/class-admin-page.php:120
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:126
+msgid "Structured data that follows your content."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:130
+msgid "SchemaDeck sections"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:188
+msgid "Schema output"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:188
+msgid "Enabled"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:188
+msgid "Disabled"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:189
+msgid "Business profile"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:189
+msgid "Ready"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:189
+msgid "Needs attention"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:190
+msgid "Mapped post types"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:191
+msgid "Available schema types"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:194
+msgid "Setup checklist"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:196
+msgid "Add your organization name and canonical URL."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:197
+msgid "Choose the schema types SchemaDeck may generate."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:198
+msgid "Map public post types to schema types."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:199
+msgid "Enable global schema output when configuration is ready."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:214
+msgid "Organization name"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:215
+msgid "Legal name"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:216
+msgid "Canonical URL"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:217
+msgid "Logo URL"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:218
+msgid "Primary image URL"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:219
+msgid "Telephone"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:220
+msgid "Email"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:221
+msgid "Street address"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:222
+msgid "City"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:223
+msgid "Region / state"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:224
+msgid "Postal code"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:225
+msgid "Country code"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:226
+msgid "Latitude"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:227
+msgid "Longitude"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:228
+msgid "Price range"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:229
+msgid "Founding date"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:230
+msgid "Tax ID"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:231
+msgid "Check-in time"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:232
+msgid "Check-out time"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:233
+msgid "Star rating"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:234
+msgid "Number of rooms"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:235
+msgid "Menu URL"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:236
+msgid "Reservations URL"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:237
+msgid "Containing place name"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:238
+msgid "Containing place URL"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:240
+msgid "Business identity"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:240
+msgid "Used as the authoritative source for Organization and LocalBusiness properties."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:244
+msgid "Schema.org business type"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:258
+msgid "Description"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:262
+msgid "Social and profile URLs"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:264
+msgid "One full URL per line."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:268
+msgid "Opening hours"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:269
+msgid "Amenities"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:270
+msgid "Cuisines served"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:277
+msgid "One value per line."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:281
+msgid "Accepts reservations"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:285
+msgid "Contact points (JSON array)"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:286
+msgid "Additional locations (JSON array)"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:308
+msgid "Schema configuration"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:308
+msgid "Control global output and assign a default schema type to each public content type."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:313
+msgid "Enable SchemaDeck JSON-LD output"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:313
+msgid "Turn this off while preparing configuration or troubleshooting."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:315
+msgid "Enabled schema types"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:324
+msgid "No schema definitions are registered yet."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:324
+msgid "Schema types will appear here after the registry is loaded."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:326
+msgid "Post type defaults"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:329
+msgid "Content type"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:329
+msgid "Generate schema"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:329
+msgid "Default type"
+msgstr ""
+
+#. translators: %s: post type label.
+#: includes/admin/class-admin-page.php:335
+#, php-format
+msgid "Enable %s"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:353
+msgid "No public post types are available."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:353
+msgid "Register a public post type to configure its schema output."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:369
+#: includes/class-field-mapper.php:20
+msgid "WordPress title"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:370
+#: includes/class-field-mapper.php:21
+msgid "WordPress content"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:371
+#: includes/class-field-mapper.php:28
+msgid "Custom post metadata"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:372
+#: includes/admin/class-admin-page.php:413
+#: includes/class-field-mapper.php:32
+msgid "Default value"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:375
+msgid "Field mapping"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:375
+msgid "Map schema properties to WordPress fields, post meta keys, or static values. Use plain source identifiers only."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:380
+msgid "There are no public post types to map."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:380
+msgid "Register a public post type before adding field mappings."
+msgstr ""
+
+#. translators: %d: number of field mappings.
+#: includes/admin/class-admin-page.php:385
+#, php-format
+msgid "%d mapping"
+msgid_plural "%d mappings"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-admin-page.php:399
+msgid "Property (for example headline)"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:400
+msgid "Data source"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:406
+msgid "Meta key / option key"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:407
+msgid "Value type"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:414
+msgid "Required"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:415
+msgid "Remove"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:418
+msgid "Add mapping"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:436
+msgid "Integrations and compatibility"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:436
+msgid "Choose who controls structured data when another SEO plugin is active."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:438
+msgid "Yoast SEO"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:439
+msgid "Rank Math"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:440
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:441
+msgid "The Events Calendar"
+msgstr ""
+
+#. translators: %s: integration name.
+#: includes/admin/class-admin-page.php:446
+#, php-format
+msgid "%s compatibility mode"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:451
+msgid "Automatic (recommended)"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:452
+msgid "SchemaDeck only"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:453
+msgid "Other plugin only"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:454
+msgid "Allow both (advanced)"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:458
+msgid "Data adapters"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:470
+msgid "Allowing both providers can produce duplicate entities. Automatic mode is safest for most sites."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:491
+msgid "Configuration validation"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:492
+msgid "This local check reviews the currently saved configuration. Test a published URL with a search engine tool for final eligibility."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:501
+msgid "No validation warnings"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:501
+msgid "The saved configuration passed SchemaDeck’s local checks."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:503
+msgid "Validator is not available."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:503
+msgid "Save your settings and reload after all SchemaDeck components are active."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:507
+msgid "Site-wide custom JSON-LD"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:511
+msgid "Advanced: provide a valid JSON object or array. It is sanitized on save and never executed."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:528
+msgid "Export"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:528
+msgid "Download a JSON copy of the complete SchemaDeck configuration."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:528
+msgid "Download export"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:529
+msgid "Import"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:529
+msgid "Import a SchemaDeck JSON export. Existing settings will be replaced after validation."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:529
+msgid "Import settings"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:530
+msgid "Diagnostics"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:530
+msgid "Download non-sensitive environment and compatibility information for support."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:530
+msgid "Download diagnostics"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:531
+msgid "Reset settings"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:531
+msgid "Replace all SchemaDeck settings with factory defaults. Post-level overrides are not deleted."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:531
+msgid "Reset to defaults"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:740
+#: includes/class-schema-registry.php:324
+msgid "Review"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:740
+msgid "Configure"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:762
+#: includes/admin/class-admin-page.php:769
+msgid "Detected and active"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:762
+#: includes/admin/class-admin-page.php:769
+msgid "Not detected"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:771
+#: includes/admin/class-admin-page.php:773
+msgid "Status unavailable"
+msgstr ""
+
+#: includes/admin/class-admin.php:84
+msgid "Enter valid JSON before continuing."
+msgstr ""
+
+#: includes/admin/class-admin.php:85
+msgid "Reset all SchemaDeck settings to their defaults? This cannot be undone."
+msgstr ""
+
+#: includes/admin/class-admin.php:86
+msgid "Copied"
+msgstr ""
+
+#: includes/admin/class-admin.php:87
+msgid "1 mapping"
+msgstr ""
+
+#. translators: %d: number of field mappings.
+#: includes/admin/class-admin.php:89
+#, php-format
+msgid "%d mappings"
+msgstr ""
+
+#: includes/admin/class-admin.php:107
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-admin.php:184
+msgid "The business email was not changed because it is invalid."
+msgstr ""
+
+#: includes/admin/class-admin.php:188
+msgid "The telephone was not changed because its format is invalid."
+msgstr ""
+
+#. translators: %s: coordinate name, latitude or longitude.
+#: includes/admin/class-admin.php:198
+#, php-format
+msgid "The %s was not changed because it is outside the valid range."
+msgstr ""
+
+#. translators: %s: business field label.
+#: includes/admin/class-admin.php:214
+#, php-format
+msgid "%s was not changed because it must contain a valid JSON array."
+msgstr ""
+
+#: includes/admin/class-meta-boxes.php:64
+msgid "SchemaDeck JSON-LD Preview"
+msgstr ""
+
+#. translators: %s: default Schema.org type.
+#: includes/admin/class-meta-boxes.php:92
+#, php-format
+msgid "Use post type default (%s)"
+msgstr ""
+
+#: includes/admin/class-meta-boxes.php:92
+msgid "none"
+msgstr ""
+
+#: includes/admin/class-meta-boxes.php:97
+msgid "Disable schema for this content"
+msgstr ""
+
+#: includes/admin/class-meta-boxes.php:97
+msgid "Prevents SchemaDeck output for this item only."
+msgstr ""
+
+#: includes/admin/class-meta-boxes.php:100
+msgid "Schema type"
+msgstr ""
+
+#: includes/admin/class-meta-boxes.php:110
+msgid "Property overrides (JSON)"
+msgstr ""
+
+#: includes/admin/class-meta-boxes.php:112
+msgid "Override generated properties with a JSON object, for example {\"headline\":\"A custom headline\"}."
+msgstr ""
+
+#: includes/admin/class-meta-boxes.php:115
+msgid "Additional custom JSON-LD"
+msgstr ""
+
+#: includes/admin/class-meta-boxes.php:117
+msgid "A valid JSON object or array. Content is encoded as data and is never executed."
+msgstr ""
+
+#: includes/admin/class-meta-boxes.php:143
+msgid "No preview is available yet"
+msgstr ""
+
+#: includes/admin/class-meta-boxes.php:144
+msgid "Save the post after selecting a schema type. A generated JSON-LD preview will appear here."
+msgstr ""
+
+#: includes/admin/class-meta-boxes.php:165
+msgid "Preview of the graph generated from the currently saved post."
+msgstr ""
+
+#: includes/admin/class-meta-boxes.php:166
+msgid "Copy JSON"
+msgstr ""
+
+#: includes/admin/class-meta-boxes.php:169
+msgid "Validation warnings"
+msgstr ""
+
+#: includes/admin/class-meta-boxes.php:176
+msgid "No local validation warnings."
+msgstr ""
+
+#: includes/admin/class-meta-boxes.php:233
+msgid "SchemaDeck did not save one or more JSON fields because the JSON was invalid or had an unsupported root."
+msgstr ""
+
+#: includes/admin/class-tools.php:58
+msgid "SchemaDeck could not create the export."
+msgstr ""
+
+#: includes/admin/class-tools.php:72
+msgid "Choose a JSON file to import."
+msgstr ""
+
+#: includes/admin/class-tools.php:76
+msgid "The import upload failed."
+msgstr ""
+
+#: includes/admin/class-tools.php:79
+msgid "The import file must be a non-empty JSON file no larger than 1 MB."
+msgstr ""
+
+#: includes/admin/class-tools.php:83
+msgid "Only .json import files are accepted."
+msgstr ""
+
+#: includes/admin/class-tools.php:88
+msgid "The import file could not be read."
+msgstr ""
+
+#: includes/admin/class-tools.php:92
+msgid "The selected file does not contain valid JSON settings."
+msgstr ""
+
+#: includes/admin/class-tools.php:99
+msgid "The SchemaDeck importer rejected this file."
+msgstr ""
+
+#: includes/admin/class-tools.php:109
+msgid "SchemaDeck settings imported successfully."
+msgstr ""
+
+#: includes/admin/class-tools.php:120
+msgid "SchemaDeck settings were reset to defaults."
+msgstr ""
+
+#: includes/admin/class-tools.php:190
+msgid "You do not have permission to use SchemaDeck tools."
+msgstr ""
+
+#: includes/admin/class-tools.php:191
+msgid "Access denied"
+msgstr ""
+
+#: includes/class-activator.php:21
+msgid "SchemaDeck requires PHP 7.4 or newer."
+msgstr ""
+
+#: includes/class-field-mapper.php:22
+msgid "Excerpt"
+msgstr ""
+
+#: includes/class-field-mapper.php:23
+msgid "Featured image"
+msgstr ""
+
+#: includes/class-field-mapper.php:24
+msgid "Permalink"
+msgstr ""
+
+#: includes/class-field-mapper.php:25
+msgid "Author"
+msgstr ""
+
+#: includes/class-field-mapper.php:26
+msgid "Publication date"
+msgstr ""
+
+#: includes/class-field-mapper.php:27
+msgid "Modified date"
+msgstr ""
+
+#: includes/class-field-mapper.php:29
+msgid "Taxonomy values"
+msgstr ""
+
+#: includes/class-field-mapper.php:30
+msgid "Site option"
+msgstr ""
+
+#: includes/class-field-mapper.php:31
+msgid "Business setting"
+msgstr ""
+
+#: includes/class-field-mapper.php:33
+msgid "Advanced Custom Fields"
+msgstr ""
+
+#: includes/class-field-mapper.php:34
+msgid "Meta Box"
+msgstr ""
+
+#: includes/class-import-export.php:43
+msgid "The import must be a JSON file smaller than 1 MB."
+msgstr ""
+
+#. translators: %s: JSON parser error message.
+#: includes/class-import-export.php:48
+#, php-format
+msgid "Invalid import JSON: %s"
+msgstr ""
+
+#: includes/class-import-export.php:51
+msgid "This is not a supported SchemaDeck configuration file."
+msgstr ""
+
+#: includes/class-import-export.php:54
+msgid "The import contains no configuration."
+msgstr ""
+
+#: includes/class-schema-manager.php:313
+msgid "Home"
+msgstr ""
+
+#: includes/class-schema-registry.php:110
+msgid "Organization"
+msgstr ""
+
+#: includes/class-schema-registry.php:111
+msgid "A company, institution, or other organization."
+msgstr ""
+
+#: includes/class-schema-registry.php:123
+msgid "Educational Organization"
+msgstr ""
+
+#: includes/class-schema-registry.php:132
+msgid "Local Business"
+msgstr ""
+
+#: includes/class-schema-registry.php:137
+msgid "Hotel"
+msgstr ""
+
+#: includes/class-schema-registry.php:142
+msgid "Resort"
+msgstr ""
+
+#: includes/class-schema-registry.php:147
+msgid "Lodging Business"
+msgstr ""
+
+#: includes/class-schema-registry.php:152
+msgid "Bed and Breakfast"
+msgstr ""
+
+#: includes/class-schema-registry.php:157
+msgid "Hotel Room"
+msgstr ""
+
+#: includes/class-schema-registry.php:169
+msgid "Accommodation"
+msgstr ""
+
+#: includes/class-schema-registry.php:179
+msgid "Restaurant"
+msgstr ""
+
+#: includes/class-schema-registry.php:184
+msgid "Food Establishment"
+msgstr ""
+
+#: includes/class-schema-registry.php:189
+msgid "Café or Coffee Shop"
+msgstr ""
+
+#: includes/class-schema-registry.php:194
+msgid "Bar or Pub"
+msgstr ""
+
+#: includes/class-schema-registry.php:199
+msgid "Store"
+msgstr ""
+
+#: includes/class-schema-registry.php:204
+msgid "Professional Service"
+msgstr ""
+
+#: includes/class-schema-registry.php:209
+msgid "Medical Business"
+msgstr ""
+
+#: includes/class-schema-registry.php:214
+msgid "Dentist"
+msgstr ""
+
+#: includes/class-schema-registry.php:219
+msgid "Legal Service"
+msgstr ""
+
+#: includes/class-schema-registry.php:224
+msgid "Real Estate Agent"
+msgstr ""
+
+#: includes/class-schema-registry.php:229
+msgid "Automotive Business"
+msgstr ""
+
+#: includes/class-schema-registry.php:234
+msgid "Sports Activity Location"
+msgstr ""
+
+#: includes/class-schema-registry.php:239
+msgid "Health and Beauty Business"
+msgstr ""
+
+#: includes/class-schema-registry.php:244
+msgid "Day Spa"
+msgstr ""
+
+#: includes/class-schema-registry.php:249
+msgid "Golf Course"
+msgstr ""
+
+#: includes/class-schema-registry.php:254
+msgid "Event Venue"
+msgstr ""
+
+#: includes/class-schema-registry.php:263
+msgid "Tourist Attraction"
+msgstr ""
+
+#: includes/class-schema-registry.php:272
+msgid "Product"
+msgstr ""
+
+#: includes/class-schema-registry.php:278
+msgid "Product Group"
+msgstr ""
+
+#: includes/class-schema-registry.php:290
+msgid "Offer"
+msgstr ""
+
+#: includes/class-schema-registry.php:302
+msgid "Aggregate Offer"
+msgstr ""
+
+#: includes/class-schema-registry.php:313
+msgid "Aggregate Rating"
+msgstr ""
+
+#: includes/class-schema-registry.php:335
+msgid "Service"
+msgstr ""
+
+#: includes/class-schema-registry.php:346
+msgid "Event"
+msgstr ""
+
+#: includes/class-schema-registry.php:352
+msgid "Article"
+msgstr ""
+
+#: includes/class-schema-registry.php:358
+msgid "Blog Posting"
+msgstr ""
+
+#: includes/class-schema-registry.php:363
+msgid "News Article"
+msgstr ""
+
+#: includes/class-schema-registry.php:368
+msgid "WebSite"
+msgstr ""
+
+#: includes/class-schema-registry.php:377
+msgid "WebPage"
+msgstr ""
+
+#: includes/class-schema-registry.php:390
+msgid "Breadcrumb List"
+msgstr ""
+
+#: includes/class-schema-registry.php:396
+msgid "Person"
+msgstr ""
+
+#: includes/class-schema-registry.php:407
+msgid "Course"
+msgstr ""
+
+#: includes/class-schema-registry.php:417
+msgid "Job Posting"
+msgstr ""
+
+#. translators: %s: JSON parser error.
+#: includes/class-schema-validator.php:44
+#, php-format
+msgid "Invalid JSON: %s"
+msgstr ""
+
+#: includes/class-schema-validator.php:50
+msgid "The JSON-LD root must be an object."
+msgstr ""
+
+#: includes/class-schema-validator.php:56
+msgid "@graph must be an array."
+msgstr ""
+
+#. translators: %d: graph node position.
+#: includes/class-schema-validator.php:79
+#, php-format
+msgid "Node %d"
+msgstr ""
+
+#: includes/class-schema-validator.php:81
+msgid "node must be an object."
+msgstr ""
+
+#: includes/class-schema-validator.php:86
+msgid "missing or invalid @type."
+msgstr ""
+
+#. translators: 1: node label, 2: Schema.org type.
+#: includes/class-schema-validator.php:92
+#, php-format
+msgid "%1$s: %2$s is not in the local registry. It may still be a valid Schema.org extension."
+msgstr ""
+
+#: includes/class-schema-validator.php:96
+msgid "@id must be an absolute URL."
+msgstr ""
+
+#. translators: 1: node label, 2: duplicate entity ID.
+#: includes/class-schema-validator.php:99
+#, php-format
+msgid "%1$s: duplicate @id %2$s."
+msgstr ""
+
+#. translators: 1: node label, 2: Schema.org type, 3: required property.
+#: includes/class-schema-validator.php:108
+#, php-format
+msgid "%1$s (%2$s): required property %3$s is missing."
+msgstr ""
+
+#. translators: 1: node label, 2: Schema.org type, 3: recommended property.
+#: includes/class-schema-validator.php:114
+#, php-format
+msgid "%1$s (%2$s): consider adding %3$s."
+msgstr ""
+
+#. translators: 1: node label, 2: Schema.org type, 3: property, 4: expected value type.
+#: includes/class-schema-validator.php:121
+#, php-format
+msgid "%1$s (%2$s): %3$s must be %4$s."
+msgstr ""
+
+#. translators: 1: node label, 2: invalid property name.
+#: includes/class-schema-validator.php:128
+#, php-format
+msgid "%1$s: invalid property name %2$s."
+msgstr ""
+
+#. translators: 1: node label, 2: empty property name.
+#: includes/class-schema-validator.php:132
+#, php-format
+msgid "%1$s: empty property %2$s should be removed."
+msgstr ""
+
+#: includes/class-schema-validator.php:184
+msgid "Product rich-result eligibility generally requires offer, review, or rating information."
+msgstr ""
+
+#: includes/class-schema-validator.php:187
+msgid "Google event features require a start date."
+msgstr ""
+
+#: includes/class-settings.php:250
+msgid "Custom JSON-LD was not saved because it is not valid JSON."
+msgstr ""
